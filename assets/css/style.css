@@ -1,0 +1,176 @@
+@font-face {
+  font-family: "Syne-SemiBold";
+  src: url("../fonts/Syne/Syne-SemiBold.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: "Poppins-semi-bold";
+  src: url("../fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url("../fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url("../fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+@font-face {
+  font-family: "Poppins-Light";
+  src: url("../fonts/Poppins/Poppins-Light.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: "DMSans-Regular";
+  src: url("../fonts/DM_Sans/DMSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+@font-face {
+  font-family: "fraunces-semibold";
+  src: url("../fonts/fraunces/Fraunces_9pt_Soft-SemiBold.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+  font-family: "Poppins-Regular";
+  font-weight: 400;
+  font-style: normal;
+}
+.fraunces{
+  font-family: "fraunces-semibold";
+
+}
+.syne-semibold {
+  font-family: "Syne-SemiBold";
+  font-weight: 600;
+  font-style: normal;
+}
+.light{
+  font-family: "Poppins-Light";
+
+}
+.regular{
+  font-family: "Poppins-Regular";
+  font-weight: 400;
+  font-style: normal;
+}
+.medium {
+  font-family: "Poppins-Medium";
+  font-weight: 500;
+  font-style: normal;
+}
+
+.dmsans {
+  font-family: "DMSans-Regular";
+  font-weight: 400;
+  font-style: normal;
+}
+
+.semi-bold{
+  font-family: "Poppins-semi-bold";
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+.item img {
+  width: unset;
+}
+
+.owl-stage {
+  display: flex;
+  align-items: center;
+}
+
+/* .custom-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.custom-dots .dot {
+  width: 2px;
+  height: 5px;
+  border-radius: 3px;
+  background-color: #45464E;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.custom-dots .dot.active {
+  background-color: #FFFFFF;
+  height: 10px;
+} */
+
+
+
+
+
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #2A81EA; 
+  border-radius: 4px; 
+  border: 2px solid #F1F1F1; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: #F1F1F1;
+  border-radius: 4px; 
+  margin-left: 10px;
+}
+
+
+
+
+
+#accordionImage {
+  transition: transform 500ms ease-in-out, opacity 500ms ease-in-out;
+}
+
+.zoom-effect {
+  display: block; /* Ensure visibility */
+  animation: zoomInOut 3s infinite ease-in-out; /* Add animation */
+  transform-origin: center; /* Scale from center */
+}
+
+@keyframes zoomInOut {
+  0% {
+      transform: scale(1); /* Original size */
+  }
+  50% {
+      transform: scale(1.1); /* Zoom in */
+  }
+  100% {
+      transform: scale(1); /* Back to original size */
+  }
+}
